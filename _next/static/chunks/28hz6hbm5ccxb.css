@@ -24,3 +24,5 @@
   .brand-guide tbody td:nth-child(5)::before{content:"Arkansas presence: ";font-weight:700}
   .brand-guide caption{display:block;width:100%}
 }
+
+@media (max-width:980px){.sticky-bar{padding-right:172px}}
