@@ -31,7 +31,7 @@ c:["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L
 10:["$","link","0",{"rel":"stylesheet","href":"/conway-ar-metal-buildings-preview/_next/static/chunks/28hz6hbm5ccxb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 29:I[97367,["$d"],"OutletBoundary"]
 9:C
-18:["$","form",null,{"className":"quote-card","id":"quote","data-quote-form":true,"data-source":"/conway-ar-metal-buildings-preview/commercial-steel-buildings","action":"#","method":"post","children":[["$","h2",null,{"data-form-title":true,"children":"Request local metal building quotes"}],["$","p",null,{"className":"progress-label js-only","data-step-label":true,"children":"Step 1 of 3 · Building"}],["$","div",null,{"className":"progress js-only","aria-hidden":"true","children":[["$","span",null,{"className":"on","data-progress":"1"}],["$","span",null,{"data-progress":"2"}],["$","span",null,{"data-progress":"3"}]]}],["$","div",null,{"className":"hp","aria-hidden":"true","children":["$","label",null,{"children":["Company website",["$","input",null,{"type":"text","name":"company_website","tabIndex":-1,"autoComplete":"off"}]]}]}],["$","fieldset",null,{"className":"step is-active","data-step":"1","children":[["$","legend",null,{"className":"fine","children":"What do you want to build?"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"className":"full","children":["Building type",["$","select",null,{"name":"building_type","required":true,"defaultValue":"Metal shop or garage","children":[["$","option","Metal shop or garage",{"children":"Metal shop or garage"}],["$","option","Steel building",{"children":"Steel building"}],["$","option","Barndominium",{"children":"Barndominium"}],["$","option","Pole barn or ag building",{"children":"Pole barn or ag building"}],["$","option","Commercial steel building",{"children":"Commercial steel building"}],["$","option","RV / boat storage or carport",{"children":"RV / boat storage or carport"}],["$","option","Not sure yet",{"children":"Not sure yet"}]]}]]}],["$","label",null,{"children":["Approximate size",["$","input",null,{"name":"size_approx","required":true,"placeholder":"30x40, or 1,200 sq ft","defaultValue":""}]]}],["$","label",null,{"children":["ZIP or town",["$","input",null,{"name":"location","required":true,"placeholder":"Conway, AR or 72032","autoComplete":"postal-code"}]]}]]}]]}],["$","fieldset",null,{"className":"step","data-step":"2","children":[["$","legend",null,{"className":"fine","children":"Timing and budget"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"children":["Timeline",["$","select",null,{"name":"timeline","required":true,"defaultValue":"1–3 months","children":[["$","option","As soon as possible",{"children":"As soon as possible"}],["$","option","1–3 months",{"children":"1–3 months"}],["$","option","3–6 months",{"children":"3–6 months"}],["$","option","6–12 months",{"children":"6–12 months"}],["$","option","Just researching",{"children":"Just researching"}]]}]]}],["$","label",null,{"children":["Budget range",["$","select",null,{"name":"budget_range","required":true,"defaultValue":"Not sure yet","children":[["$","option","Under $15,000",{"children":"Under $15,000"}],["$","option","$$15,000–$40,000",{"children":"$$15,000–$40,000"}],["$","option","$$40,000–$80,000",{"children":"$$40,000–$80,000"}],["$","option","$$80,000–$150,000",{"children":"$$80,000–$150,000"}],["$","option","$$150,000+",{"children":"$$150,000+"}],["$","option","Not sure yet",{"children":"Not sure yet"}]]}]]}],["$","label",null,{"className":"full","children":["Notes",["$","textarea",null,{"name":"notes","placeholder":"Doors, slab, insulation, city vs county, anything a builder should know"}]]}]]}]]}],["$","fieldset",null,{"className":"step","data-step":"3","children":[["$","legend",null,{"className":"fine","children":"How should a builder reach you?"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"children":["Name",["$","input",null,{"name":"name","required":true,"autoComplete":"name"}]]}],["$","label",null,{"children":["Phone",["$","input",null,{"name":"phone","required":true,"autoComplete":"tel","inputMode":"tel"}]]}],["$","label",null,{"className":"full","children":["Email",["$","input",null,{"name":"email","type":"email","required":true,"autoComplete":"email"}]]}]]}],["$","div",null,{"className":"consent-box","children":["$","label",null,{"className":"check","children":[["$","input",null,{"type":"checkbox","name":"consent","value":"yes","required":true}],["$","span",null,{"children":["I agree that independent local builders may contact me by phone, text, or email about this metal building request. Consent is not required to purchase anything. Message and data rates may apply. I can ask to stop further contact. See the ",["$","a",null,{"href":"/conway-ar-metal-buildings-preview/privacy","children":"privacy policy"}],"."]}]]}]}]]}],["$","div",null,{"className":"step-nav js-only","children":["$L21","$L22","$L23"]}],"$L24","$L25","$L26","$L27","$L28"]}]
+18:["$","form",null,{"className":"quote-card","id":"quote","data-quote-form":true,"name":"quote","data-source":"/conway-ar-metal-buildings-preview/commercial-steel-buildings","action":"/","method":"post","children":[["$","h2",null,{"data-form-title":true,"children":"Request local metal building quotes"}],["$","p",null,{"className":"progress-label js-only","data-step-label":true,"children":"Step 1 of 3 · Building"}],["$","div",null,{"className":"progress js-only","aria-hidden":"true","children":[["$","span",null,{"className":"on","data-progress":"1"}],["$","span",null,{"data-progress":"2"}],["$","span",null,{"data-progress":"3"}]]}],["$","div",null,{"className":"hp","aria-hidden":"true","children":[["$","input",null,{"type":"hidden","name":"form-name","value":"quote"}],["$","label",null,{"children":["Company website",["$","input",null,{"type":"text","name":"company_website","tabIndex":-1,"autoComplete":"off"}]]}]}],["$","fieldset",null,{"className":"step is-active","data-step":"1","children":[["$","legend",null,{"className":"fine","children":"What do you want to build?"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"className":"full","children":["Building type",["$","select",null,{"name":"building_type","required":true,"defaultValue":"Metal shop or garage","children":[["$","option","Metal shop or garage",{"children":"Metal shop or garage"}],["$","option","Steel building",{"children":"Steel building"}],["$","option","Barndominium",{"children":"Barndominium"}],["$","option","Pole barn or ag building",{"children":"Pole barn or ag building"}],["$","option","Commercial steel building",{"children":"Commercial steel building"}],["$","option","RV / boat storage or carport",{"children":"RV / boat storage or carport"}],["$","option","Not sure yet",{"children":"Not sure yet"}]]}]]}],["$","label",null,{"children":["Approximate size",["$","input",null,{"name":"size_approx","required":true,"placeholder":"30x40, or 1,200 sq ft","defaultValue":""}]]}],["$","label",null,{"children":["ZIP or town",["$","input",null,{"name":"location","required":true,"placeholder":"Conway, AR or 72032","autoComplete":"postal-code"}]]}]]}]]}],["$","fieldset",null,{"className":"step","data-step":"2","children":[["$","legend",null,{"className":"fine","children":"Timing and budget"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"children":["Timeline",["$","select",null,{"name":"timeline","required":true,"defaultValue":"1–3 months","children":[["$","option","As soon as possible",{"children":"As soon as possible"}],["$","option","1–3 months",{"children":"1–3 months"}],["$","option","3–6 months",{"children":"3–6 months"}],["$","option","6–12 months",{"children":"6–12 months"}],["$","option","Just researching",{"children":"Just researching"}]]}]]}],["$","label",null,{"children":["Budget range",["$","select",null,{"name":"budget_range","required":true,"defaultValue":"Not sure yet","children":[["$","option","Under $15,000",{"children":"Under $15,000"}],["$","option","$$15,000–$40,000",{"children":"$$15,000–$40,000"}],["$","option","$$40,000–$80,000",{"children":"$$40,000–$80,000"}],["$","option","$$80,000–$150,000",{"children":"$$80,000–$150,000"}],["$","option","$$150,000+",{"children":"$$150,000+"}],["$","option","Not sure yet",{"children":"Not sure yet"}]]}]]}],["$","label",null,{"className":"full","children":["Notes",["$","textarea",null,{"name":"notes","placeholder":"Doors, slab, insulation, city vs county, anything a builder should know"}]]}]]}]]}],["$","fieldset",null,{"className":"step","data-step":"3","children":[["$","legend",null,{"className":"fine","children":"How should a builder reach you?"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"children":["Name",["$","input",null,{"name":"name","required":true,"autoComplete":"name"}]]}],["$","label",null,{"children":["Phone",["$","input",null,{"name":"phone","required":true,"autoComplete":"tel","inputMode":"tel"}]]}],["$","label",null,{"className":"full","children":["Email",["$","input",null,{"name":"email","type":"email","required":true,"autoComplete":"email"}]]}]]}],["$","div",null,{"className":"consent-box","children":["$","label",null,{"className":"check","children":[["$","input",null,{"type":"checkbox","name":"consent","value":"yes","required":true}],["$","span",null,{"children":["I agree that independent local builders may contact me by phone, text, or email about this metal building request. Consent is not required to purchase anything. Message and data rates may apply. I can ask to stop further contact. See the ",["$","a",null,{"href":"/conway-ar-metal-buildings-preview/privacy","children":"privacy policy"}],"."]}]]}]}]]}],["$","div",null,{"className":"step-nav js-only","children":["$L21","$L22","$L23"]}],"$L24","$L25","$L26","$L27","$L28"]}]
 19:["$","$L29",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
 21:["$","button",null,{"className":"btn btn-ghost","type":"button","data-back":true,"hidden":true,"children":"Back"}]
 22:["$","button",null,{"className":"btn btn-copper","type":"button","data-next":true,"children":"Continue"}]
@@ -40,7 +40,7 @@ c:["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L
 25:["$","p",null,{"className":"fine","children":"Free service. We connect you with independent local builders."}]
 26:["$","div",null,{"className":"form-success","data-form-success":true,"hidden":true,"role":"status","aria-live":"polite","children":[["$","h2",null,{"children":"Request received"}],["$","p",null,{"children":"Your request was saved. An independent local builder may follow up by phone, text, or email."}]]}]
 27:["$","p",null,{"className":"form-status","data-form-status":true,"hidden":true,"role":"alert","aria-live":"assertive"}]
-2b:T866,
+2b:T1144,
 (function(){
   var form = document.currentScript && document.currentScript.closest("form");
   if (!form || form.dataset.bound) return;
@@ -80,12 +80,60 @@ c:["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L
     show(Math.max(1, step-1));
   });
   show(1);
+  var THANKS = "Thanks — we got your request. A local builder will reach out shortly; for anything urgent call (619) 844-4401.";
+  function showError(msg){
+    var status = form.querySelector("[data-form-status]");
+    if (status) { status.hidden = false; status.className = "form-status is-error"; status.textContent = msg; }
+  }
   form.addEventListener("submit", function(event){
     event.preventDefault();
-    if (document.documentElement.classList.contains("js") && step < 3) { if (validStep(step)) show(step+1); return; }
+    if (document.documentElement.classList.contains("js") && step !== 3) { if (validStep(step)) show(step+1); return; }
     if (!form.reportValidity()) return;
-    var status = form.querySelector("[data-form-status]");
-    if (status) { status.hidden = false; status.className = "form-status"; status.textContent = "Preview only — form submissions are disabled in this preview. To reach us, please call (619) 844-4401."; }
+    var consent = form.querySelector('[name="consent"]');
+    if (consent && !consent.checked) { consent.reportValidity(); return; }
+    if (form.dataset.sending === "1") return;
+    var params = new URLSearchParams();
+    if (!form.querySelector('input[name="form-name"]')) params.append("form-name", "quote");
+    var fields = form.querySelectorAll("input[name], select[name], textarea[name]");
+    for (var i=0;i<fields.length;i++){
+      var el = fields[i];
+      if (el.type === "checkbox" || el.type === "radio") { if (el.checked) params.append(el.name, el.value || "yes"); }
+      else params.append(el.name, el.value);
+    }
+    params.append("source_page", form.getAttribute("data-source") || window.location.pathname);
+    var btn = form.querySelector("[data-submit]");
+    var btnText = btn ? btn.textContent : "";
+    form.dataset.sending = "1";
+    if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+    var st = form.querySelector("[data-form-status]");
+    if (st) { st.hidden = true; st.textContent = ""; }
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: params.toString()
+    }).then(function(res){
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      var kids = form.children;
+      for (var k=0;k<kids.length;k++){
+        var c = kids[k];
+        if (c.tagName !== "H2" && !c.hasAttribute("data-form-success")) c.hidden = true;
+      }
+      var title = form.querySelector("[data-form-title]");
+      if (title) title.hidden = true;
+      var success = form.querySelector("[data-form-success]");
+      if (success) {
+        var p = success.querySelector("p");
+        if (p) p.textContent = THANKS;
+        success.hidden = false;
+        try { success.scrollIntoView({ block: "center" }); } catch (e) {}
+      } else {
+        showError(THANKS);
+      }
+    }).catch(function(err){
+      form.dataset.sending = "";
+      if (btn) { btn.disabled = false; btn.textContent = btnText; }
+      showError("Sorry, your request could not be sent" + (err && err.message ? " (" + err.message + ")" : "") + ". Please call (619) 844-4401 and we will take your details by phone.");
+    });
   });
 })();28:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2b"}}]
 1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
