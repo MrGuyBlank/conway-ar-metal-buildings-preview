@@ -1,0 +1,83 @@
+2:"$Sreact.fragment"
+3:"/conway-ar-metal-buildings-preview/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+17:"ViewportBoundary"
+18:I[97367,["$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+a:[["$","source",null,{"type":"image/avif","srcSet":"/conway-ar-metal-buildings-preview/images/blueprint-contact-480.avif 480w, /conway-ar-metal-buildings-preview/images/blueprint-contact-800.avif 800w, /conway-ar-metal-buildings-preview/images/blueprint-contact-1280.avif 1280w","sizes":"100vw"}],["$","source",null,{"type":"image/webp","srcSet":"/conway-ar-metal-buildings-preview/images/blueprint-contact-480.webp 480w, /conway-ar-metal-buildings-preview/images/blueprint-contact-800.webp 800w, /conway-ar-metal-buildings-preview/images/blueprint-contact-1280.webp 1280w","sizes":"100vw"}],["$","img",null,{"src":"/conway-ar-metal-buildings-preview/images/blueprint-contact-1280.jpg","srcSet":"/conway-ar-metal-buildings-preview/images/blueprint-contact-480.jpg 480w, /conway-ar-metal-buildings-preview/images/blueprint-contact-800.jpg 800w, /conway-ar-metal-buildings-preview/images/blueprint-contact-1280.jpg 1280w","sizes":"100vw","alt":"Blueprint isometric drawing of a metal shop with a roll-up door, a walk door, and a location marker","width":1280,"height":720,"loading":"eager","fetchPriority":"high","decoding":"sync"}]]
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://conwayarmetalbuildings.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Get a quote\",\"item\":\"https://conwayarmetalbuildings.com/contact\"}]}"}}],["$","section",null,{"className":"page-banner","children":[["$","picture",null,{"children":"$a"}],["$","div",null,{"className":"wrap banner-copy","children":[["$","p",null,{"className":"kicker","children":"Conway, Arkansas"}],["$","h1",null,{"children":"Get a Metal Building Quote in Conway, AR"}]]}]]}],["$","nav",null,{"className":"crumbs wrap","aria-label":"Breadcrumb","children":[["$","a",null,{"href":"/conway-ar-metal-buildings-preview/","children":"Home"}],[["$","span","/conway-ar-metal-buildings-preview/contact",{"children":[" / ",["$","a",null,{"href":"/conway-ar-metal-buildings-preview/contact","children":"Get a quote"}]]}]]]}],["$","section",null,{"className":"section","style":{"paddingTop":8},"children":["$","div",null,{"className":"wrap grid-2","children":[["$","div",null,{"children":[["$","p",null,{"className":"lede","children":"Share the building type, approximate size, timeline, and budget. Free for homeowners, with no obligation. Requests can be connected to independent local builders who serve Conway and Faulkner County."}],["$","p",null,{"children":["Prefer to talk?"," ",["$","a",null,{"href":"tel:+16198444401","data-call":"contact","children":"(619) 844-4401"}]]}],["$","p",null,{"className":"fine","children":["Free service. We connect you with independent local builders. See the ",["$","a",null,{"href":"/conway-ar-metal-buildings-preview/terms","children":"disclosure"}],"."]}]]}],["$","form",null,{"className":"quote-card","id":"quote","data-quote-form":true,"data-source":"/conway-ar-metal-buildings-preview/contact","action":"#","method":"post","children":[["$","h2",null,{"data-form-title":true,"children":"Request local metal building quotes"}],["$","p",null,{"className":"progress-label js-only","data-step-label":true,"children":"Step 1 of 3 · Building"}],["$","div",null,{"className":"progress js-only","aria-hidden":"true","children":[["$","span",null,{"className":"on","data-progress":"1"}],["$","span",null,{"data-progress":"2"}],["$","span",null,{"data-progress":"3"}]]}],["$","div",null,{"className":"hp","aria-hidden":"true","children":["$","label",null,{"children":["Company website",["$","input",null,{"type":"text","name":"company_website","tabIndex":-1,"autoComplete":"off"}]]}]}],["$","fieldset",null,{"className":"step is-active","data-step":"1","children":[["$","legend",null,{"className":"fine","children":"What do you want to build?"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"className":"full","children":["Building type",["$","select",null,{"name":"building_type","required":true,"defaultValue":"Metal shop or garage","children":[["$","option","Metal shop or garage",{"children":"Metal shop or garage"}],["$","option","Steel building",{"children":"Steel building"}],["$","option","Barndominium",{"children":"Barndominium"}],["$","option","Pole barn or ag building",{"children":"Pole barn or ag building"}],["$","option","Commercial steel building",{"children":"Commercial steel building"}],["$","option","RV / boat storage or carport",{"children":"RV / boat storage or carport"}],["$","option","Not sure yet",{"children":"Not sure yet"}]]}]]}],["$","label",null,{"children":["Approximate size",["$","input",null,{"name":"size_approx","required":true,"placeholder":"30x40, or 1,200 sq ft","defaultValue":""}]]}],["$","label",null,{"children":["ZIP or town",["$","input",null,{"name":"location","required":true,"placeholder":"Conway, AR or 72032","autoComplete":"postal-code"}]]}]]}]]}],["$","fieldset",null,{"className":"step","data-step":"2","children":[["$","legend",null,{"className":"fine","children":"Timing and budget"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"children":["Timeline",["$","select",null,{"name":"timeline","required":true,"defaultValue":"1–3 months","children":[["$","option","As soon as possible",{"children":"As soon as possible"}],["$","option","1–3 months",{"children":"1–3 months"}],["$","option","3–6 months",{"children":"3–6 months"}],["$","option","6–12 months",{"children":"6–12 months"}],["$","option","Just researching",{"children":"Just researching"}]]}]]}],"$Lb","$Lc"]}]]}],"$Ld","$Le","$Lf","$L10","$L11","$L12","$L13"]}],"$L14"]}]}]],null,"$L15"]}],"p":"$@16","v":null,"s":"$8"}}]]
+1:[["children",{"s":"contact","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Get a Metal Building Quote in Conway, AR"}],["$","meta","1",{"name":"description","content":"Request metal building quotes in Conway, Arkansas. Share your building type, size, timeline, and budget to get matched with a local builder."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","3",{"name":"googlebot","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://conwayarmetalbuildings.com/contact/"}],["$","meta","5",{"property":"og:title","content":"Get a Metal Building Quote in Conway, AR"}],["$","meta","6",{"property":"og:description","content":"Request metal building quotes in Conway, Arkansas. Share your building type, size, timeline, and budget to get matched with a local builder."}],["$","meta","7",{"property":"og:url","content":"https://conwayarmetalbuildings.com/contact/"}],["$","meta","8",{"property":"og:site_name","content":"Conway AR Metal Buildings"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Get a Metal Building Quote in Conway, AR"}],["$","meta","13",{"name":"twitter:description","content":"Request metal building quotes in Conway, Arkansas. Share your building type, size, timeline, and budget to get matched with a local builder."}],["$","link","14",{"rel":"icon","href":"/conway-ar-metal-buildings-preview/icon.svg?icon.1iy_ytf-grgr7.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$8"}},"u":"$@1e","b":"I40sFjUhGnOAqReIIBOgM"}
+20:I[97367,["$3"],"OutletBoundary"]
+b:["$","label",null,{"children":["Budget range",["$","select",null,{"name":"budget_range","required":true,"defaultValue":"Not sure yet","children":[["$","option","Under $15,000",{"children":"Under $15,000"}],["$","option","$$15,000–$40,000",{"children":"$$15,000–$40,000"}],["$","option","$$40,000–$80,000",{"children":"$$40,000–$80,000"}],["$","option","$$80,000–$150,000",{"children":"$$80,000–$150,000"}],["$","option","$$150,000+",{"children":"$$150,000+"}],["$","option","Not sure yet",{"children":"Not sure yet"}]]}]]}]
+c:["$","label",null,{"className":"full","children":["Notes",["$","textarea",null,{"name":"notes","placeholder":"Doors, slab, insulation, city vs county, anything a builder should know"}]]}]
+d:["$","fieldset",null,{"className":"step","data-step":"3","children":[["$","legend",null,{"className":"fine","children":"How should a builder reach you?"}],["$","div",null,{"className":"form-grid","children":[["$","label",null,{"children":["Name",["$","input",null,{"name":"name","required":true,"autoComplete":"name"}]]}],["$","label",null,{"children":["Phone",["$","input",null,{"name":"phone","required":true,"autoComplete":"tel","inputMode":"tel"}]]}],["$","label",null,{"className":"full","children":["Email",["$","input",null,{"name":"email","type":"email","required":true,"autoComplete":"email"}]]}]]}],["$","div",null,{"className":"consent-box","children":["$","label",null,{"className":"check","children":[["$","input",null,{"type":"checkbox","name":"consent","value":"yes","required":true}],["$","span",null,{"children":["I agree that independent local builders may contact me by phone, text, or email about this metal building request. Consent is not required to purchase anything. Message and data rates may apply. I can ask to stop further contact. See the ",["$","a",null,{"href":"/conway-ar-metal-buildings-preview/privacy","children":"privacy policy"}],"."]}]]}]}]]}]
+e:["$","div",null,{"className":"step-nav js-only","children":[["$","button",null,{"className":"btn btn-ghost","type":"button","data-back":true,"hidden":true,"children":"Back"}],["$","button",null,{"className":"btn btn-copper","type":"button","data-next":true,"children":"Continue"}],["$","button",null,{"className":"btn btn-copper","type":"submit","data-submit":true,"hidden":true,"children":"Send my request"}]]}]
+f:["$","p",null,{"className":"nojs-submit","children":["$","button",null,{"className":"btn btn-copper","type":"submit","children":"Send my request"}]}]
+10:["$","p",null,{"className":"fine","children":"Free service. We connect you with independent local builders."}]
+11:["$","div",null,{"className":"form-success","data-form-success":true,"hidden":true,"role":"status","aria-live":"polite","children":[["$","h2",null,{"children":"Request received"}],["$","p",null,{"children":"Your request was saved. An independent local builder may follow up by phone, text, or email."}]]}]
+12:["$","p",null,{"className":"form-status","data-form-status":true,"hidden":true,"role":"alert","aria-live":"assertive"}]
+1f:T866,
+(function(){
+  var form = document.currentScript && document.currentScript.closest("form");
+  if (!form || form.dataset.bound) return;
+  form.dataset.bound = "1";
+  var step = 1;
+  var labels = ["Step 1 of 3 · Building", "Step 2 of 3 · Timing", "Step 3 of 3 · Contact"];
+  function show(n){
+    step = n;
+    form.querySelectorAll("[data-step]").forEach(function(el){
+      el.classList.toggle("is-active", el.getAttribute("data-step") === String(n));
+    });
+    form.querySelectorAll("[data-progress]").forEach(function(el){
+      el.classList.toggle("on", Number(el.getAttribute("data-progress")) <= n);
+    });
+    var label = form.querySelector("[data-step-label]");
+    if (label) label.textContent = labels[n-1];
+    var back = form.querySelector("[data-back]");
+    var next = form.querySelector("[data-next]");
+    var submit = form.querySelector("[data-submit]");
+    if (back) back.hidden = n === 1;
+    if (next) next.hidden = n === 3;
+    if (submit) submit.hidden = n !== 3;
+  }
+  function validStep(n){
+    var box = form.querySelector('[data-step="'+n+'"]');
+    if (!box) return true;
+    var fields = box.querySelectorAll("input, select, textarea");
+    for (var i=0;i<fields.length;i++){
+      if (!fields[i].checkValidity()) { fields[i].reportValidity(); return false; }
+    }
+    return true;
+  }
+  form.querySelector("[data-next]") && form.querySelector("[data-next]").addEventListener("click", function(){
+    if (validStep(step)) show(step+1);
+  });
+  form.querySelector("[data-back]") && form.querySelector("[data-back]").addEventListener("click", function(){
+    show(Math.max(1, step-1));
+  });
+  show(1);
+  form.addEventListener("submit", function(event){
+    event.preventDefault();
+    if (document.documentElement.classList.contains("js") && step < 3) { if (validStep(step)) show(step+1); return; }
+    if (!form.reportValidity()) return;
+    var status = form.querySelector("[data-form-status]");
+    if (status) { status.hidden = false; status.className = "form-status"; status.textContent = "Preview only — form submissions are disabled in this preview. To reach us, please call (619) 844-4401."; }
+  });
+})();13:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$1f"}}]
+14:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var p=new URLSearchParams(location.search);var s=p.get(\"size\");var t=p.get(\"type\");function apply(){var f=document.querySelector(\"[data-quote-form]\");if(!f)return;if(s&&/^\\d{2,3}x\\d{2,3}$/.test(s)){var i=f.querySelector('[name=\"size_approx\"]');if(i)i.value=s;}if(t){var sel=f.querySelector('[name=\"building_type\"]');if(sel){for(var k=0;k<sel.options.length;k++){if(sel.options[k].value===t){sel.value=t;break;}}}}}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",apply);else apply();})();"}}]
+15:["$","$L20",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1e:true
+8:300
+21:null
+8:C
+6:"$undefined"
+1d:"$undefined"
+16:"$undefined"

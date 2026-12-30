@@ -1,0 +1,40 @@
+# Conway AR Metal Buildings
+
+> Free planning and quote-matching service for metal buildings, metal shops, garages, and steel buildings in Conway, Arkansas and Faulkner County. Requests are connected to independent local builders.
+
+Canonical site: https://conwayarmetalbuildings.com
+Phone: (619) 844-4401
+
+## What this site is
+- Local quote-matching resource for Conway, AR
+- Covers metal shops and garages, steel buildings, pole barns, commercial buildings, RV/boat storage, and barndominiums
+- Publishes typical cost estimates, not quotes
+- Publishes permit facts from official City of Conway, Faulkner County OEM, and Arkansas licensing pages
+
+## Key facts
+- Bare searches for "Conway metal buildings" often mean Conway, South Carolina. This site is Conway, Arkansas.
+- City of Conway: accessory building permit over 50 sq ft; metal buildings need 90 mph wind engineering including footing and anchorage; continuous perimeter foundation at 160+ sq ft; 10 ft separation between detached buildings.
+- Unincorporated Faulkner County: no county building permit; floodplain development permits via Faulkner County OEM/911 in special flood hazard areas.
+- Arkansas licensing: commercial license for $50,000+ on non-single-family projects; residential builders license for single-family homes over $2,000 unless an exception applies.
+
+## Important pages
+- https://conwayarmetalbuildings.com/
+- https://conwayarmetalbuildings.com/metal-shops-garages
+- https://conwayarmetalbuildings.com/cost-guide
+- https://conwayarmetalbuildings.com/cost-calculator
+- https://conwayarmetalbuildings.com/permit-guide
+- https://conwayarmetalbuildings.com/permit-quiz
+- https://conwayarmetalbuildings.com/permit-checklist
+- https://conwayarmetalbuildings.com/faq
+- https://conwayarmetalbuildings.com/steel-building-brands
+- https://conwayarmetalbuildings.com/contact
+
+## Brand guide
+- The brand guide names well-known metal building brands only to identify their products.
+- Brand names are trademarks of their respective owners and are used only to identify their products. Conway, AR Metal Buildings is not affiliated with, endorsed by, or an authorized dealer of any brand listed.
+- Facts on that page are tied to each brand’s own public website. The page is not a ranking and does not publish prices.
+
+## Official sources
+- https://conwayarkansas.gov/permits-inspections/accessory-and-prefabricated-building-permit-guidelines/
+- https://www.oem911.faulknercounty.org/index.php?Itemid=218&id=7&option=com_content&view=article
+- https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/apply-for-contractors-license-registration/

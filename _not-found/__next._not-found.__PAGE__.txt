@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/conway-ar-metal-buildings-preview/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/conway-ar-metal-buildings-preview/_next/static/chunks/2-ue40fbvxqhl.js"
+b:I[22016,["$3","$a"],""]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"section not-found","children":["$","div",null,{"className":"wrap narrow","children":[["$","p",null,{"className":"kicker","children":"Conway, Arkansas"}],["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That address is not a page on this Conway, AR metal buildings site. Use the links below to get back to planning tools or a quote request."}],["$","p",null,{"className":"not-found-actions","children":[["$","$Lb",null,{"className":"btn btn-copper","href":"/conway-ar-metal-buildings-preview/","children":"Back to the homepage"}],["$","$Lb",null,{"className":"btn btn-ghost","href":"/conway-ar-metal-buildings-preview/contact","children":"Get a quote"}],["$","a",null,{"className":"btn btn-ghost","href":"tel:+16198444401","children":["Call ","(619) 844-4401"]}]]}],["$","p",null,{"children":[["$","$Lb",null,{"href":"/conway-ar-metal-buildings-preview/cost-calculator","children":"Cost calculator"}]," · ",["$","$Lb",null,{"href":"/conway-ar-metal-buildings-preview/permit-quiz","children":"Permit quiz"}]," · ",["$","$Lb",null,{"href":"/conway-ar-metal-buildings-preview/faq","children":"FAQ"}]]}]]}]}],[["$","script","script-0",{"src":"/conway-ar-metal-buildings-preview/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/conway-ar-metal-buildings-preview/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found | Conway, AR Metal Buildings"}],["$","meta","1",{"name":"description","content":"Planning help for metal buildings, metal shops, garages, and steel buildings in Conway, Arkansas and Faulkner County. Request quotes from local builders."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","link","3",{"rel":"canonical","href":"https://conwayarmetalbuildings.com/"}],["$","meta","4",{"property":"og:title","content":"Page not found | Conway, AR Metal Buildings"}],["$","meta","5",{"property":"og:description","content":"Planning help for metal buildings, metal shops, garages, and steel buildings in Conway, Arkansas and Faulkner County. Request quotes from local builders."}],["$","meta","6",{"property":"og:site_name","content":"Conway AR Metal Buildings"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Page not found | Conway, AR Metal Buildings"}],["$","meta","11",{"name":"twitter:description","content":"Planning help for metal buildings, metal shops, garages, and steel buildings in Conway, Arkansas and Faulkner County. Request quotes from local builders."}],["$","link","12",{"rel":"icon","href":"/conway-ar-metal-buildings-preview/icon.svg?icon.1iy_ytf-grgr7.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"u":"$@16","b":"I40sFjUhGnOAqReIIBOgM"}
+e:null
+16:true
+8:300
+8:C
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"

@@ -1,0 +1,24 @@
+Image credits for Conway, AR Metal Buildings
+
+The building images on this site are illustrative renderings and blueprint-style drawings created for this site. They are not photos of completed local projects, and they were not built by this site. Each image is used once.
+
+- Homepage hero: site-owned:homepage-hero.png
+- Shops card: site-owned:card-shops.png
+- Barndominium card: site-owned:card-barndominium.png
+- Pole barn card: site-owned:card-pole-barn.png
+- Commercial card: site-owned:card-commercial.png
+- RV and boat storage card: site-owned:card-rv-storage.png
+- Shops page: site-owned:hero-shops.png
+- Barndominiums page hero: site-owned:hero-barndominium.png
+- Pole barns page: site-owned:hero-pole-barn.png
+- Commercial steel buildings page: site-owned:hero-commercial.png
+- RV and boat storage page: site-owned:hero-rv-storage.png
+- Cost guide: site-owned:blueprint-cost-guide.png
+- Permit guide: site-owned:blueprint-permit-guide.png
+- Size visualizer: site-owned:blueprint-floor-plan.png
+- Barndominiums page body: site-owned:blueprint-barndo-plan.png
+- Cost calculator: site-owned:blueprint-elevation.png
+- Permit checklist: site-owned:blueprint-anchoring.png
+- Brand guide: site-owned:blueprint-brands.png
+- Contact page: site-owned:blueprint-contact.png
+- Share image: text card with the site name. No building image.
