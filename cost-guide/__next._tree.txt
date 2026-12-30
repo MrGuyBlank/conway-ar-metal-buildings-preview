@@ -1,5 +1,5 @@
-:HL["/conway-ar-metal-buildings-preview/_next/static/chunks/28hz6hbm5ccxb.css","style"]
-:HL["/conway-ar-metal-buildings-preview/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/28hz6hbm5ccxb.css","style"]
+:HL["/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"cost-guide","h":64,"c":"$Q2"}]]
 0:{"b":"I40sFjUhGnOAqReIIBOgM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

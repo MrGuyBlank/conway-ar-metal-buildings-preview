@@ -2,7 +2,7 @@
    Runs independently of React hydration. If the inline form script is attached, this does nothing.
    If hydration replaced the form and dropped the inline script, this binds the same behavior. */
 (function () {
-  var THANKS = "Thanks — we got your request. A local builder will reach out shortly; for anything urgent call (619) 844-4401.";
+  var THANKS = "Thanks — we got your request. A local builder will reach out shortly.";
   var labels = ["Step 1 of 3 · Building", "Step 2 of 3 · Timing", "Step 3 of 3 · Contact"];
 
   function bind(form) {
@@ -93,7 +93,7 @@
       }).catch(function (err) {
         form.dataset.sending = "";
         if (btn) { btn.disabled = false; btn.textContent = btnText; }
-        showError("Sorry, your request could not be sent" + (err && err.message ? " (" + err.message + ")" : "") + ". Please call (619) 844-4401 and we will take your details by phone.");
+        showError("Something went wrong — please try again in a minute.");
       });
     });
   }
