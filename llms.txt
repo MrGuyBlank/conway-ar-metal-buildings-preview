@@ -1,37 +1,53 @@
 # Conway AR Metal Buildings
 
-> Free planning and quote-matching service for metal buildings, metal shops, garages, and steel buildings in Conway, Arkansas and Faulkner County. Requests are connected to independent local builders.
+> Free quote-matching service for metal buildings in Conway, Arkansas and Faulkner County: metal shops and garages, barndominiums, pole barns and ag buildings, commercial steel buildings, and RV/boat storage and carports. It is not a builder. Requests from the website quote form go to independent local builders, who follow up by phone, text, or email. Free for property owners, no obligation.
 
-Canonical site: https://conwayarmetalbuildings.com
+Canonical site: https://conwayarmetalbuildings.com/
+Contact: the quote form at https://conwayarmetalbuildings.com/contact/ (no phone number or street address is published; the site is operated remotely by John Barton).
 
-## What this site is
-- Local quote-matching resource for Conway, AR
-- Covers metal shops and garages, steel buildings, pole barns, commercial buildings, RV/boat storage, and barndominiums
-- Publishes typical cost estimates, not quotes
-- Publishes permit facts from official City of Conway, Faulkner County OEM, and Arkansas licensing pages
-
-## Key facts
+## Who it serves and where
+- Homeowners, farms, and businesses planning a metal building.
+- Conway, AR (Faulkner County seat) and Faulkner County, plus nearby Greenbrier, Vilonia, Mayflower (Faulkner County), Cabot (Lonoke County), Maumelle and North Little Rock (Pulaski County), Morrilton (Conway County), and Russellville (Pope County).
 - Bare searches for "Conway metal buildings" often mean Conway, South Carolina. This site is Conway, Arkansas.
+
+## Typical costs (2026 planning estimates, not quotes; see https://conwayarmetalbuildings.com/cost-guide/)
+- Installed carport: $1,800–$8,500
+- Two-car metal garage: $18,000–$38,000
+- 30x40 shop, weather-tight: $36,000–$70,000
+- Insulated working shop: $42–$75 per sq ft
+- Enclosed ag building, 30x60 to 60x100: $40,000–$180,000
+- Barndominium shell: $22–$50 per sq ft; finished barndominium: $95–$130+ per sq ft
+
+## How it works
+1. Describe the building type, approximate size, ZIP or town, timeline, and budget on the quote form.
+2. The request is shared with independent local builders who serve that area.
+3. A builder follows up; compare bids with no obligation.
+
+## Permit facts (official sources below)
 - City of Conway: accessory building permit over 50 sq ft; metal buildings need 90 mph wind engineering including footing and anchorage; continuous perimeter foundation at 160+ sq ft; 10 ft separation between detached buildings.
 - Unincorporated Faulkner County: no county building permit; floodplain development permits via Faulkner County OEM/911 in special flood hazard areas.
 - Arkansas licensing: commercial license for $50,000+ on non-single-family projects; residential builders license for single-family homes over $2,000 unless an exception applies.
 
-## Important pages
-- https://conwayarmetalbuildings.com/
-- https://conwayarmetalbuildings.com/metal-shops-garages
-- https://conwayarmetalbuildings.com/cost-guide
-- https://conwayarmetalbuildings.com/cost-calculator
-- https://conwayarmetalbuildings.com/permit-guide
-- https://conwayarmetalbuildings.com/permit-quiz
-- https://conwayarmetalbuildings.com/permit-checklist
-- https://conwayarmetalbuildings.com/faq
-- https://conwayarmetalbuildings.com/steel-building-brands
-- https://conwayarmetalbuildings.com/contact
+## Pages
+- [Home](https://conwayarmetalbuildings.com/): overview, how it works, FAQ
+- [Metal shops & garages](https://conwayarmetalbuildings.com/metal-shops-garages/)
+- [Barndominiums](https://conwayarmetalbuildings.com/barndominiums/)
+- [Pole barns & ag buildings](https://conwayarmetalbuildings.com/pole-barns/)
+- [Commercial steel buildings](https://conwayarmetalbuildings.com/commercial-steel-buildings/)
+- [RV, boat storage & carports](https://conwayarmetalbuildings.com/rv-boat-storage/)
+- [Cost guide](https://conwayarmetalbuildings.com/cost-guide/)
+- [Cost calculator](https://conwayarmetalbuildings.com/cost-calculator/)
+- [Permit guide](https://conwayarmetalbuildings.com/permit-guide/)
+- [Permit quiz](https://conwayarmetalbuildings.com/permit-quiz/)
+- [Permit checklist](https://conwayarmetalbuildings.com/permit-checklist/)
+- [Size visualizer](https://conwayarmetalbuildings.com/size-visualizer/)
+- [Metal building brand guide](https://conwayarmetalbuildings.com/steel-building-brands/)
+- [FAQ](https://conwayarmetalbuildings.com/faq/)
+- [Get a quote](https://conwayarmetalbuildings.com/contact/)
+- Service areas: https://conwayarmetalbuildings.com/areas/greenbrier/, https://conwayarmetalbuildings.com/areas/vilonia/, https://conwayarmetalbuildings.com/areas/mayflower/, https://conwayarmetalbuildings.com/areas/cabot/, https://conwayarmetalbuildings.com/areas/maumelle/, https://conwayarmetalbuildings.com/areas/morrilton/, https://conwayarmetalbuildings.com/areas/russellville/, https://conwayarmetalbuildings.com/areas/north-little-rock/
 
 ## Brand guide
-- The brand guide names well-known metal building brands only to identify their products.
-- Brand names are trademarks of their respective owners and are used only to identify their products. Conway, AR Metal Buildings is not affiliated with, endorsed by, or an authorized dealer of any brand listed.
-- Facts on that page are tied to each brand’s own public website. The page is not a ranking and does not publish prices.
+- Names well-known metal building brands only to identify their products. Brand names are trademarks of their owners; this site is not affiliated with, endorsed by, or a dealer of any brand. It is not a ranking and publishes no brand prices.
 
 ## Official sources
 - https://conwayarkansas.gov/permits-inspections/accessory-and-prefabricated-building-permit-guidelines/
