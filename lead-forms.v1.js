@@ -26,7 +26,7 @@
       '<form novalidate><div class="lead-row"><label>Name<input name="name" autocomplete="name" required maxlength="80"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label></div>' +
       '<label class="lead-hp" aria-hidden="true">Company website<input name="company_website" tabindex="-1" autocomplete="off"></label>' +
       '<div class="lead-actions"><button class="btn btn-copper" type="submit">Get the free checklist</button></div>' +
-      '<p class="lead-fine">We use your email only to send project resources and won\u2019t sell it. See the <a href="/privacy/">privacy policy</a>.</p><p class="lead-msg" role="status" aria-live="polite"></p></form></section>';
+      '<p class="lead-fine">Your email stays private and is never sold. See the <a href="/privacy/">privacy policy</a>.</p><p class="lead-msg" role="status" aria-live="polite"></p></form></section>';
     var f = slot.querySelector("form"), msg = slot.querySelector(".lead-msg");
     f.addEventListener("submit", function (e) {
       e.preventDefault(); if (f.dataset.sending) return;
